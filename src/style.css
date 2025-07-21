@@ -1,0 +1,78 @@
+body{
+  background-color: black;
+  color: white;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 16px;
+  width: 100%;
+  height: calc(100vh - 32px);
+  align-items: center;
+}
+/* 모바일 대응 */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.grid-title {
+  grid-row: 1;
+  padding: 16px;
+  font-size: clamp(1rem, 8vw, 10rem);
+  font-weight: bold;
+}
+/* 반응형 디자인을 위한 폰트 크기 조정 */
+@media (max-width: 768px) {
+  .grid-title {
+    font-size: clamp(1rem, 8vw, 2rem);
+  }
+}
+
+.grid-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(0, 550px));
+  gap: 16px;
+  place-content: center;
+}
+
+/* 각 내용 박스 */
+.grid-content {
+  height: 675px;
+  border: 1px solid white;
+  font-size: clamp(1rem, 2vw, 1.5rem); /* 열 너비에 따라 폰트 크기 반응형 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+.grid-image {
+  flex-grow: 9;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid-item {
+  flex-grow: 1;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  font-size: 20px
+}
+
+.grid-item span {
+  background-color: gray;
+  opacity: 10;
+  color: darkgray;
+  font-size: 15px;
+  border-radius: 5px;
+  padding: 4px;
+}

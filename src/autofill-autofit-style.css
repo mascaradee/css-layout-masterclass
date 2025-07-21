@@ -1,0 +1,16 @@
+.father {
+  display: grid;
+  gap: 10px;
+  height: 100vh;
+  font-size: 28px;
+  color:white;
+  /*grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /*화면크기에 맞춰 비율분할*!*/
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); /*비율분할이지만 최소크기유지하염 비어있는 열 생성*/
+}
+
+.child {
+  background-color: tomato;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

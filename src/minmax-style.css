@@ -1,0 +1,18 @@
+.father {
+  display: grid;
+  gap: 10px;
+  height: 100vh;
+  font-size: 28px;
+  color:white;
+  /*grid-template-columns: 1fr max-content 1fr;*/ /*최대크기 지정, 줄바꿈 없음*/
+  /*grid-template-columns: 1fr 1fr 1fr*/
+  /*grid-template-columns: 1fr minmax(300px, 1fr) 1fr; !*최소최대크기 지정*!*/
+  grid-template-columns: repeat(3, minmax(300px, 1fr)); /*자동스크롤*/
+}
+
+.child {
+  background-color: tomato;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

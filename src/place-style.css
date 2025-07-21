@@ -1,0 +1,37 @@
+.father {
+  background-color: aquamarine;
+  display: grid;
+  grid-template-columns: repeat(5, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 10px;
+  height: 50vh;
+  font-size: 28px;
+  color:white;
+
+  /*grid = item 그룹기준, 크기가 fr이면 화면을 비율 분할하는것이라 확인할수 없다.*/
+  /*justify-content: center;*/
+  /*align-content: center;*/
+  place-content: center;
+
+  /*item, 내용 기준*/
+  /*justify-items: stretch;*/
+  /*align-items: stretch;*/
+  /*place-items: start center;*/
+
+}
+
+.child {
+  width: 50px;
+  height: 50px;
+  background-color: #4CAF50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.child:nth-child(2) {
+  background-color: #f44336;
+  /*justify-self: start;*/
+  /*align-self: center;*/
+  place-self: center start;
+}
